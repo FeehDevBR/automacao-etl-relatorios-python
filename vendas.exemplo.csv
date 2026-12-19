@@ -1,0 +1,19 @@
+data;produto;categoria;valor;quantidade
+2026-11-03;Teclado mecânico;Informática;89,90 €;2
+05/11/2026; rato sem fios ; informática ;25,50;3
+2026-11-08;Cadeira ergonómica;Escritório;249,00 €;1
+12-11-2026;Monitor 27 polegadas;Informática;€ 329.99;1
+2026-11-15;Bloco de notas;Escritório;4,20;10
+2026-11-18;Garrafa térmica;Casa;18,75;4
+2026-11-21;Auscultadores;Áudio;59,99 €;2
+25/11/2026;Coluna Bluetooth; áudio ;45,00;1
+2026-12-01;Teclado mecânico;Informática;89,90 €;1
+2026-12-02;Rato sem fios;Informática;25,50;2
+2026-12-03;Secretária;Escritório;399,00 €;1
+2026-12-04;Luminária LED;Casa;34,90;2
+2026-12-05;Auscultadores;Áudio;59,99 €;1
+2026-12-05;Auscultadores;Áudio;59,99 €;1
+2026-12-06;Servidor dedicado;Informática;9.999,00 €;1
+32/13/2026;Produto com data má;Casa;10,00;1
+2026-12-07;Produto sem valor;Casa;;1
+2026-12-08;;Casa;12,00;1
